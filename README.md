@@ -1,5 +1,10 @@
 # Mayhem Strategy - Trading Bot for Solana
 
+https://x.com/mayhemstrategy
+
+<img width="1664" height="624" alt="image" src="https://github.com/user-attachments/assets/bdd579cd-5463-4c0f-9199-00d87fd0bb46" />
+
+
 ## Overview
 
 Mayhem Strategy is a sophisticated trading system that exploits the Mayhem bot mechanics on PumpFun to create sustainable tokenomics with long-term viability through automated buyback mechanisms, liquidity management, and price stabilization strategies.
