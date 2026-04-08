@@ -1,0 +1,60 @@
+{
+  "name": "@mayhem-strategy/core",
+  "version": "1.0.0",
+  "description": "Sophisticated trading system exploiting Mayhem bot mechanics on PumpFun with automated buyback mechanisms and liquidity management",
+  "private": true,
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx watch src/index.ts",
+    "start": "node dist/index.js",
+    "monitor": "tsx src/monitor.ts",
+    "buyback": "tsx src/buyback.ts",
+    "lint": "eslint src --ext .ts",
+    "format": "prettier --write src/**/*.ts",
+    "test": "vitest",
+    "type-check": "tsc --noEmit",
+    "clean": "rm -rf dist"
+  },
+  "keywords": [
+    "solana",
+    "trading",
+    "mayhem",
+    "pumpfun",
+    "bot",
+    "buyback",
+    "tokenomics"
+  ],
+  "author": "Mayhem Strategy Team",
+  "license": "MIT",
+  "dependencies": {
+    "@metaplex-foundation/js": "^0.19.5",
+    "@noble/curves": "^1.2.0",
+    "@solana/spl-token": "^0.3.10",
+    "@solana/web3.js": "^1.78.0",
+    "axios": "^1.6.2",
+    "bs58": "^5.0.0",
+    "dotenv": "^16.3.1",
+    "pino": "^8.16.2",
+    "pino-pretty": "^10.2.3",
+    "winston": "^3.11.0",
+    "zod": "^3.22.4"
+  },
+  "devDependencies": {
+    "@types/bs58": "^4.0.2",
+    "@types/node": "^20.10.0",
+    "@typescript-eslint/eslint-plugin": "^6.12.0",
+    "@typescript-eslint/parser": "^6.12.0",
+    "eslint": "^8.54.0",
+    "prettier": "^3.1.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.3",
+    "vitest": "^0.34.6"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
+  }
+}

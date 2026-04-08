@@ -1,0 +1,75 @@
+version: '3.8'
+
+services:
+  trading-bot:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: mayhem-trading-bot
+    env_file: .env
+    volumes:
+      - ./logs:/app/logs
+      - ./data:/app/data
+    restart: unless-stopped
+    logging:
+      driver: 'json-file'
+      options:
+        max-size: '100m'
+        max-file: '10'
+    environment:
+      - NODE_ENV=production
+      - LOG_LEVEL=info
+
+  buyback-daemon:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: mayhem-buyback-daemon
+    env_file: .env
+    entrypoint: npm run buyback
+    volumes:
+      - ./logs:/app/logs
+      - ./data:/app/data
+    restart: unless-stopped
+    depends_on:
+      - trading-bot
+    logging:
+      driver: 'json-file'
+      options:
+        max-size: '50m'
+        max-file: '5'
+    environment:
+      - NODE_ENV=production
+      - LOG_LEVEL=info
+
+  monitor-dashboard:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: mayhem-monitor-dashboard
+    env_file: .env
+    entrypoint: npm run monitor
+    volumes:
+      - ./logs:/app/logs
+      - ./data:/app/data
+    restart: unless-stopped
+    depends_on:
+      - trading-bot
+    logging:
+      driver: 'json-file'
+      options:
+        max-size: '50m'
+        max-file: '5'
+    environment:
+      - NODE_ENV=production
+      - LOG_LEVEL=info
+
+volumes:
+  logs:
+    driver: local
+  data:
+    driver: local
+
+networks:
+  default:
+    name: mayhem-network

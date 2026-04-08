@@ -1,0 +1,59 @@
+MIT License
+
+Copyright (c) 2026 Mayhem Strategy Team
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+DISCLAIMER:
+
+MAYHEM STRATEGY IS PROVIDED "AS IS" FOR RESEARCH AND EDUCATIONAL PURPOSES ONLY.
+
+THIS SOFTWARE:
+- IS NOT FINANCIAL ADVICE
+- INVOLVES SUBSTANTIAL RISK OF LOSS
+- MAY NOT BE SUITABLE FOR ALL INVESTORS
+- PAST PERFORMANCE DOES NOT GUARANTEE FUTURE RESULTS
+- MAY RESULT IN LOSS OF FUNDS
+
+USERS ACKNOWLEDGE AND ACCEPT THESE CONDITIONS:
+1. They are knowledgeable about cryptocurrency and trading
+2. They can afford to lose all funds deployed to the strategy
+3. They understand the risks of blockchain transactions (immutability, finality)
+4. They have read and understand all documentation
+5. They use the software entirely at their own risk
+6. They hold the authors, contributors, and maintainers harmless
+
+Before use, users should:
+- Test extensively with small amounts on testnet
+- Understand the strategy mechanics completely
+- Review all code and understand what it does
+- Have a risk management plan
+- Set appropriate position sizes
+- Monitor bot activity regularly
+- Ensure proper key management and security
+
+Users may not use this software for:
+- Regulatory evasion
+- Illegal market manipulation
+- Fraud or deception
+- Unfair trading practices
+- Violation of exchange terms of service
+
+By using this software, users agree to all terms and accept full responsibility
+for any losses or consequences.
